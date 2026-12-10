@@ -235,6 +235,12 @@
 @media screen and (max-width: 479px) {
   /* GENRAL HTML ELEMENTS */
 
+  .menu-main {
+    min-width: 300px;
+    max-width: 479px;
+    padding: 0px;
+  }
+
 
   /* HOME */
 
@@ -249,10 +255,27 @@
 
   /* MENU */
 
-  .card-flex-row .card {
-    width: 85%;
+  .card-flex-row {
+    min-width: 300px;
+    max-width: 479px;
+    align-items: center;
+    margin-right: auto;
+    margin-left: auto;
   }
 
+  .menu-container {
+    min-width: 300px;
+    width: 100%;
+    /* margin-right: auto;
+    margin-left: auto; */
+  }
+
+  .card-flex-row .card {
+    /* min-width: 220px; */
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+  }
 
 
   /* CONTACTS */

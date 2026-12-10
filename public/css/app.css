@@ -5,6 +5,7 @@
 }
 
 body {
+  width: 100dvw;
   background-color: linen;
   overflow-x: hidden;
 }
@@ -18,7 +19,6 @@ img {
 }
 
 main {
-  width: 100%;
   padding: 50px;
 }
 
