@@ -114,6 +114,14 @@
     margin: 0px;
   }
 
+  .home-h2 {
+    margin-top: 10px;
+  }
+
+  .home-pars {
+    padding: 10px;
+  }
+
 
   /* MENU */
 
@@ -313,6 +321,16 @@
 
 
   /* HOME */
+
+  .home-card-text {
+    max-height: 300px;
+    font-size: 14px;
+  }
+
+  .home-pars {
+    padding: 5px;
+  }
+
 
 
   /* CONTACTS */
