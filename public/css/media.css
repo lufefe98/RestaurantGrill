@@ -75,9 +75,14 @@
 
   /* REVIEWS */
 
+  .review-details {
+    font-size: small;
+  }
+
   textarea {
     width: 100%;
   }
+
 
 
   /* ABOUT US */
@@ -184,6 +189,11 @@
 
 
   /* REVIEWS */
+
+  
+  .review-details {
+    font-size: medium;
+  }
 
   .stars {
     width: 50%;
@@ -385,6 +395,14 @@
 
 
   /* REVIEWS */
+
+  .review-details {
+    font-size: 15px;
+  }
+
+  .review-options-btn {
+  font-size: 15px;    
+  }
 
 
   /* ABOUT US */
