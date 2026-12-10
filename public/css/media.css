@@ -367,6 +367,22 @@
 
   /* RESERVATIONS */
 
+  .res-location {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+  }
+
+  .form-text {
+    text-align: center;
+  }
+
+  .date-inputs .input-div {
+    width: 50%;
+    font-size: 14px;
+  }
+
 
   /* REVIEWS */
 
